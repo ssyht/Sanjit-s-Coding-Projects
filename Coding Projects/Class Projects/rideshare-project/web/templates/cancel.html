@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h1>Cancel Reservation</h1>
+
+<form action="/cancel_confirm" method="POST">
+    <label>Reservation ID:</label>
+    <input name="reservation_id" required>
+
+    <button class="action-btn">Cancel Reservation</button>
+</form>
+
+{% endblock %}

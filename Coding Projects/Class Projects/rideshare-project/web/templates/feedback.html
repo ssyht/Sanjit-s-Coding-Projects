@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h1>Leave Feedback</h1>
+
+<form action="/feedback_submit" method="POST">
+    <label>Your User ID:</label>
+    <input name="user_id" required>
+
+    <label>Comments:</label>
+    <input name="comment" required>
+
+    <button class="action-btn">Submit Feedback</button>
+</form>
+
+{% endblock %}

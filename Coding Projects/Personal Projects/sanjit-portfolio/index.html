@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sanjit Subhash - DevOps Engineer & Software Developer</title>
+    
+    <!-- Local Font Declarations -->
+    <style>
+        @font-face {
+            font-family: 'Inter';
+            src: url('fonts/Inter-Light-BETA.otf') format('opentype');
+            font-weight: 300;
+        }
+        @font-face {
+            font-family: 'Inter';
+            src: url('fonts/Inter-Regular.otf') format('opentype');
+            font-weight: 400;
+        }
+        @font-face {
+            font-family: 'Inter';
+            src: url('fonts/Inter-Medium.otf') format('opentype');
+            font-weight: 500;
+        }
+        @font-face {
+            font-family: 'Space Grotesk';
+            src: url('fonts/SpaceGrotesk-Light.otf') format('opentype');
+            font-weight: 300;
+        }
+        @font-face {
+            font-family: 'Space Grotesk';
+            src: url('fonts/SpaceGrotesk-Regular.otf') format('opentype');
+            font-weight: 400;
+        }
+    </style>
+    
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav id="nav">
+        <div class="logo" onclick="showHome()">Sanjit</div>
+        <ul class="nav-links">
+            <li><a href="#home" onclick="showHome()">Home</a></li>
+            <li><a href="mailto:sanjit.subhash@gmail.com" class="cta-btn">Get in Touch</a></li>
+        </ul>
+    </nav>
+
+    <!-- Home Page -->
+    <div id="home-page">
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-content">
+                <span class="hero-tag">Data Science Student @ Mizzou</span>
+                <h1>
+                    <span class="gradient-text">Sanjit</span><br>
+                    Subhash
+                </h1>
+                <p class="hero-subtitle">
+                    DevOps Engineer | Software Developer | AI/ML Enthusiast crafting secure, scalable solutions at the intersection of cloud infrastructure and intelligent systems.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#selection" class="btn-primary">Explore My Work</a>
+                    <a href="https://linkedin.com/in/sanjitsubhash" target="_blank" class="btn-secondary">LinkedIn</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="hero-image-container">
+                    <img src="images/Sanjit.JPG" alt="Sanjit Subhash" id="hero-img">
+                </div>
+            </div>
+            <div class="stats">
+                <div class="stat-item">
+                    <div class="stat-number">3.7</div>
+                    <div class="stat-label">GPA</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">10+</div>
+                    <div class="stat-label">Projects</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">5+</div>
+                    <div class="stat-label">Cloud Tools</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Page Selection -->
+        <section class="page-selection" id="selection">
+            <div class="section-header">
+                <span class="section-tag">Choose Your Path</span>
+                <h2 class="section-title">What Brings You Here?</h2>
+                <p class="section-subtitle">Select the experience tailored to your needs</p>
+            </div>
+            <div class="page-cards">
+                <div class="page-card" onclick="showRecruiterPage()">
+                    <div class="page-card-content">
+                        <div class="page-icon">💼</div>
+                        <h3>For Recruiters</h3>
+                        <p>Comprehensive professional overview including experience, skills, certifications, and achievements. Perfect for hiring managers and technical recruiters.</p>
+                        <a href="#" class="cta-link">View Professional Profile →</a>
+                    </div>
+                </div>
+                <div class="page-card" onclick="showUserPage()">
+                    <div class="page-card-content">
+                        <div class="page-icon">🚀</div>
+                        <h3>For Everyone Else</h3>
+                        <p>Explore my projects, technical blog posts, open-source contributions, and innovative solutions. See what I'm building and learning.</p>
+                        <a href="#" class="cta-link">Explore Projects →</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Recruiter Page -->
+    <div class="recruiter-page" id="recruiter-page">
+        <div class="page-hero">
+            <a href="#" class="back-btn" onclick="showHome()">← Back to Home</a>
+            <h1>Professional <span class="gradient-text">Overview</span></h1>
+            <p>DevOps Engineer & Software Developer specializing in Cloud Infrastructure, Confidential Computing, and AI/ML Systems</p>
+            <div class="hero-buttons">
+                <a href="mailto:sanjit.subhash@gmail.com" class="btn-primary">Schedule Interview</a>
+                <a href="https://linkedin.com/in/sanjitsubhash" target="_blank" class="btn-secondary">LinkedIn Profile</a>
+            </div>
+        </div>
+
+        <!-- Experience -->
+        <section>
+            <div class="section-header">
+                <span class="section-tag">Professional Journey</span>
+                <h2 class="section-title">Experience</h2>
+            </div>
+            <div class="experience-grid">
+                <div class="experience-card">
+                    <div class="experience-header">
+                        <div class="experience-title">
+                            <div class="experience-company">University of Missouri, VIMAN Lab</div>
+                            <h3>Research Assistant - Cyber Education Research Infrastructure</h3>
+                            <div class="experience-location">Columbia, MO</div>
+                        </div>
+                        <div class="experience-date">Dec 2024 – Present</div>
+                    </div>
+                    <ul class="experience-description">
+                        <li>Collaborated on Confidential Computing research implementing Trusted Execution Environments (TEEs) and hardware-assisted cryptography for data privacy in untrusted environments</li>
+                        <li>Developed Arculus mission-based drones for Edge Computing and Zero-Trust architecture using Terraform, applying Reinforcement Learning and Federated Learning techniques</li>
+                        <li>Designed secure client-server architecture using Docker Swarm with policy enforcement mechanisms for distributed systems</li>
+                        <li>Conducted experiments measuring latency and throughput improvements for bioinformatics tasks within TEEs</li>
+                        <li>Co-authored IEEE Transaction Extension research paper on Confidential Computing (VE3C) detailing TEE implementations with remote attestation and sealed I/O</li>
+                    </ul>
+                </div>
+
+                <div class="experience-card">
+                    <div class="experience-header">
+                        <div class="experience-title">
+                            <div class="experience-company">Leggett & Platt Automotive</div>
+                            <h3>Cloud DevOps Intern</h3>
+                            <div class="experience-location">Carthage, MO</div>
+                        </div>
+                        <div class="experience-date">May 2025 – Aug 2025</div>
+                    </div>
+                    <ul class="experience-description">
+                        <li>Developed self-service infrastructure provisioning platform using Azure DevOps, automating cloud resource deployment and reducing manual overhead for development teams</li>
+                        <li>Designed and implemented comprehensive Azure DevOps YAML pipelines orchestrating end-to-end deployment with dynamic parameterization, conditional deployments, and multi-stage approval workflows</li>
+                        <li>Integrated Azure Policy as governance guardrails to enforce organizational standards for cost optimization and security compliance, including SKU restrictions and mandatory tagging</li>
+                        <li>Automated provisioning of Azure cloud-native services including Key Vaults, collaborating with architecture and security teams to align infrastructure automation with enterprise standards</li>
+                    </ul>
+                </div>
+
+                <div class="experience-card">
+                    <div class="experience-header">
+                        <div class="experience-title">
+                            <div class="experience-company">True Manufacturing, Inc.</div>
+                            <h3>Systems Engineer - Job Shadow</h3>
+                            <div class="experience-location">O'Fallon, MO</div>
+                        </div>
+                        <div class="experience-date">Mar 2023</div>
+                    </div>
+                    <ul class="experience-description">
+                        <li>Implemented administrative security controls and mobile device management (MDM) for company-sponsored devices, ensuring compliance with IT security policies and endpoint protection standards</li>
+                        <li>Gained hands-on experience with enterprise IT infrastructure, system administration, and operational technology (OT) security practices in industrial manufacturing environment</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills -->
+        <section class="skills-section">
+            <div class="section-header">
+                <span class="section-tag">Technical Arsenal</span>
+                <h2 class="section-title">Skills & Technologies</h2>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h4>Programming Languages</h4>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">C</span>
+                        <span class="skill-tag">C++</span>
+                        <span class="skill-tag">C#</span>
+                        <span class="skill-tag">Go</span>
+                        <span class="skill-tag">JavaScript</span>
+                        <span class="skill-tag">SQL</span>
+                        <span class="skill-tag">R</span>
+                        <span class="skill-tag">Bash</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h4>Cloud Platforms</h4>
+                    <div class="skill-tags">
+                        <span class="skill-tag">AWS (EC2, Nitro, SageMaker)</span>
+                        <span class="skill-tag">Microsoft Azure</span>
+                        <span class="skill-tag">Google Cloud Platform</span>
+                        <span class="skill-tag">Oracle Cloud</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h4>DevOps & Tools</h4>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Azure DevOps</span>
+                        <span class="skill-tag">Docker Swarm</span>
+                        <span class="skill-tag">Kubernetes</span>
+                        <span class="skill-tag">Terraform</span>
+                        <span class="skill-tag">Jenkins</span>
+                        <span class="skill-tag">Ansible</span>
+                        <span class="skill-tag">Git/GitHub</span>
+                        <span class="skill-tag">Jira</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h4>Cybersecurity</h4>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Confidential Computing</span>
+                        <span class="skill-tag">TEEs</span>
+                        <span class="skill-tag">Zero-Trust Architecture</span>
+                        <span class="skill-tag">Certifier Framework</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h4>AI/Machine Learning</h4>
+                    <div class="skill-tags">
+                        <span class="skill-tag">NLP</span>
+                        <span class="skill-tag">LLMs (GPT, Gemini, Llama)</span>
+                        <span class="skill-tag">Reinforcement Learning</span>
+                        <span class="skill-tag">Deep Learning</span>
+                        <span class="skill-tag">Hugging Face</span>
+                        <span class="skill-tag">Fine-Tuning</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h4>Operating Systems</h4>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Linux (Ubuntu, Debian)</span>
+                        <span class="skill-tag">Windows</span>
+                        <span class="skill-tag">macOS/iOS</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects -->
+        <section>
+            <div class="section-header">
+                <span class="section-tag">Innovation</span>
+                <h2 class="section-title">Key Projects</h2>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3 class="project-title">Multi-Lingual Budgeting Assistant</h3>
+                        <div class="project-tech">Python | Gemini API | Certifier Framework</div>
+                    </div>
+                    <p class="project-description">
+                        Developed AI-powered budgeting assistant for governments and individuals using Gemini models while preserving privacy through confidential computing techniques during Google DevFest Build AI hackathon. Implemented multi-lingual support for accessibility across diverse user populations.
+                    </p>
+                </div>
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3 class="project-title">Generative AI for Social Good</h3>
+                        <div class="project-tech">Python | NLP | LLMs</div>
+                    </div>
+                    <p class="project-description">
+                        Secured 4th place at MUIDSI Hackathon by developing AI model for automated transcription, study material generation, and corporate knowledge management. Leveraged large language models and natural language processing for document generation and knowledge extraction.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section class="contact-section">
+            <div class="section-header">
+                <span class="section-tag">Let's Connect</span>
+                <h2 class="section-title">Get in Touch</h2>
+            </div>
+            <div class="contact-info">
+                <div class="contact-item">
+                    <strong>Email</strong>
+                    <a href="mailto:sanjit.subhash@gmail.com">sanjit.subhash@gmail.com</a>
+                </div>
+                <div class="contact-item">
+                    <strong>Phone</strong>
+                    <a href="tel:314-682-9772">314-682-9772</a>
+                </div>
+                <div class="contact-item">
+                    <strong>LinkedIn</strong>
+                    <a href="https://linkedin.com/in/sanjitsubhash" target="_blank">linkedin.com/in/sanjitsubhash</a>
+                </div>
+                <div class="contact-item">
+                    <strong>Location</strong>
+                    <span>Columbia, MO</span>
+                </div>
+            </div>
+            <div class="hero-buttons">
+                <a href="mailto:sanjit.subhash@gmail.com" class="btn-primary">Send Message</a>
+                <a href="#" onclick="showHome()" class="btn-secondary">Back to Home</a>
+            </div>
+        </section>
+    </div>
+
+    <!-- User Page -->
+    <div class="user-page" id="user-page">
+        <div class="page-hero">
+            <a href="#" class="back-btn" onclick="showHome()">← Back to Home</a>
+            <h1>Projects & <span class="gradient-text">Innovation</span></h1>
+            <p>Exploring the intersection of cloud computing, AI/ML, and cybersecurity through hands-on projects and research</p>
+        </div>
+
+        <!-- Featured Projects -->
+        <section>
+            <div class="section-header">
+                <span class="section-tag">Featured Work</span>
+                <h2 class="section-title">Recent Projects</h2>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3 class="project-title">Arculus Zero-Trust Edge Computing</h3>
+                        <div class="project-tech">Terraform | Go | Python | K3s | React | PostgreSQL</div>
+                    </div>
+                    <p class="project-description">
+                        Designed and implemented Zero-Trust edge computing testbed managing distributed node clusters for autonomous drone mission workflows with RBAC and TBAC. Developed full-stack mission planning system with encrypted mission manifests, real-time monitoring, and automated network policy management.
+                    </p>
+                </div>
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3 class="project-title">Multi-Lingual AI Budgeting Assistant</h3>
+                        <div class="project-tech">Python | React | Gemini API | PostgreSQL | Chart.js</div>
+                    </div>
+                    <p class="project-description">
+                        AI-powered financial planning application using Google Gemini LLM with custom prompt engineering, supporting 5+ languages. Implemented secure backend with confidential computing techniques to protect sensitive financial data during AI processing.
+                    </p>
+                </div>
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3 class="project-title">Confidential Computing Research</h3>
+                        <div class="project-tech">Python | Docker | TEEs | Hardware Cryptography</div>
+                    </div>
+                    <p class="project-description">
+                        Developed distributed client-server application using Docker Swarm, implementing secure communication protocols for 3-node architecture. Engineered data processing pipelines optimizing bioinformatics workloads, reducing latency by 40% through algorithm optimization.
+                    </p>
+                </div>
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3 class="project-title">Generative AI for Social Good</h3>
+                        <div class="project-tech">Python | NLP | LLMs | Transformers</div>
+                    </div>
+                    <p class="project-description">
+                        4th place winner at MUIDSI Hackathon. Developed AI model for automated transcription, study material generation, and corporate knowledge management using large language models and natural language processing.
+                    </p>
+                </div>
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3 class="project-title">Azure Infrastructure Automation</h3>
+                        <div class="project-tech">Azure DevOps | Terraform | YAML | Python</div>
+                    </div>
+                    <p class="project-description">
+                        Full-stack self-service infrastructure platform with React frontend and Python backend, enabling developers to provision cloud resources through intuitive web interface. Built automated CI/CD pipelines reducing deployment time by 60%.
+                    </p>
+                </div>
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3 class="project-title">Honeypot Security System</h3>
+                        <div class="project-tech">Python | CHN Server | Network Security</div>
+                    </div>
+                    <p class="project-description">
+                        Implemented honeypot deployment system integrating CHN Server for threat intelligence, monitoring attack patterns including GPS spoofing, DDoS attacks, and brute force attempts with automated defense mechanisms.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Research & Publications -->
+        <section>
+            <div class="section-header">
+                <span class="section-tag">Academic Work</span>
+                <h2 class="section-title">Research & Publications</h2>
+            </div>
+            <div class="experience-grid">
+                <div class="experience-card">
+                    <div class="experience-header">
+                        <div class="experience-title">
+                            <div class="experience-company">IEEE Transaction Extension</div>
+                            <h3>Confidential Computing (VE3C) Research Paper</h3>
+                            <div class="experience-location">Co-Author</div>
+                        </div>
+                        <div class="experience-date">2024-2025</div>
+                    </div>
+                    <ul class="experience-description">
+                        <li>Detailed TEE implementations with remote attestation and sealed I/O for secure distributed systems</li>
+                        <li>Contributed 5,000+ lines of production-quality Python and C++ code with comprehensive documentation</li>
+                        <li>Research focused on hardware-assisted cryptography and data privacy in untrusted environments</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tech Stack -->
+        <section class="skills-section">
+            <div class="section-header">
+                <span class="section-tag">Tools I Use</span>
+                <h2 class="section-title">Technology Stack</h2>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h4>Web Development</h4>
+                    <div class="skill-tags">
+                        <span class="skill-tag">React</span>
+                        <span class="skill-tag">Node.js</span>
+                        <span class="skill-tag">Express</span>
+                        <span class="skill-tag">FastAPI</span>
+                        <span class="skill-tag">Flask</span>
+                        <span class="skill-tag">WebSockets</span>
+                        <span class="skill-tag">REST APIs</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h4>Databases</h4>
+                    <div class="skill-tags">
+                        <span class="skill-tag">PostgreSQL</span>
+                        <span class="skill-tag">MongoDB</span>
+                        <span class="skill-tag">MySQL</span>
+                        <span class="skill-tag">Redis</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h4>AI/ML Frameworks</h4>
+                    <div class="skill-tags">
+                        <span class="skill-tag">TensorFlow</span>
+                        <span class="skill-tag">PyTorch</span>
+                        <span class="skill-tag">Scikit-learn</span>
+                        <span class="skill-tag">Pandas</span>
+                        <span class="skill-tag">NumPy</span>
+                        <span class="skill-tag">Transformers</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h4>Infrastructure as Code</h4>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Terraform</span>
+                        <span class="skill-tag">Docker</span>
+                        <span class="skill-tag">Kubernetes</span>
+                        <span class="skill-tag">K3s</span>
+                        <span class="skill-tag">Ansible</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section class="contact-section">
+            <div class="section-header">
+                <span class="section-tag">Let's Collaborate</span>
+                <h2 class="section-title">Work Together</h2>
+                <p class="section-subtitle">Interested in collaborating on a project or just want to chat about tech? Let's connect!</p>
+            </div>
+            <div class="contact-info">
+                <div class="contact-item">
+                    <strong>Email</strong>
+                    <a href="mailto:sanjit.subhash@gmail.com">sanjit.subhash@gmail.com</a>
+                </div>
+                <div class="contact-item">
+                    <strong>LinkedIn</strong>
+                    <a href="https://linkedin.com/in/sanjitsubhash" target="_blank">Connect on LinkedIn</a>
+                </div>
+                <div class="contact-item">
+                    <strong>Location</strong>
+                    <span>Columbia, MO</span>
+                </div>
+            </div>
+            <div class="hero-buttons">
+                <a href="mailto:sanjit.subhash@gmail.com" class="btn-primary">Start a Conversation</a>
+                <a href="#" onclick="showHome()" class="btn-secondary">Back to Home</a>
+            </div>
+        </section>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

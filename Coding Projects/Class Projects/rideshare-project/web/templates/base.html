@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RideShare System</title>
+
+    <!-- GOOGLE FONTS -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- MAIN CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <!-- FULL BACKGROUND IMAGE -->
+    <div class="bg-image"></div>
+
+    <!-- DARK OVERLAY FOR CONTRAST -->
+    <div class="bg-overlay"></div>
+
+    <!-- NAVIGATION -->
+    <header class="navbar">
+        <div class="nav-title">RideShare</div>
+    </header>
+
+    <!-- MAIN CONTENT CONTAINER -->
+    <main class="content-wrapper">
+        <div class="glass-card">
+            {% block content %}
+            {% endblock %}
+        </div>
+    </main>
+
+</body>
+</html>
